@@ -28,7 +28,8 @@
     $ mysql -u root -p
       > CREATE USER 'evemu'@'%' IDENTIFIED BY 'evemu';
       > GRANT USAGE ON *.* TO 'evemu'@'%' IDENTIFIED BY 'evemu' WITH MAX_QUERIES_PER_HOUR 0 MAX_CONNECTIONS_PER_HOUR 0 MAX_UPDATES_PER_HOUR 0 MAX_USER_CONNECTIONS 0;
-      > CREATE DATABASE IF NOT EXISTS `evemu`;GRANT ALL PRIVILEGES ON `evemu`.* TO 'evemu'@'%'; 
+      > CREATE DATABASE IF NOT EXISTS `evemu`;
+      > GRANT ALL PRIVILEGES ON `evemu`.* TO 'evemu'@'%'; 
       > EXIT;
       
     Change to the sql/ directory:
