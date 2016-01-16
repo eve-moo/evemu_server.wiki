@@ -1,11 +1,11 @@
 # Linux Database configuration
 
-#### Debian Linux
+#### Debian Linux (Jessie|Current Stable)
 
     Requirements
     * mysql-server-5.5
 
-    Install requirements from core/extra/community/aut
+    Install requirements from the repo
     $ apt-get install mysql-server-5.5
 	
 	MySQL Configuration options:
