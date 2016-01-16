@@ -1,4 +1,4 @@
-# Welcome to the evemu_server wiki on Github!
+# EVEmu Wiki
 
 #### Usefull pages
  * [[Setup Information|Setup]]
