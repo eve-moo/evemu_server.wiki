@@ -15,7 +15,7 @@
 	   * key_buffer = 256M
 	  Inside [mysqldump]
 	   * max_allowed_packet = 1000M
-	
+	$ systemctl restart mysql
     Setup:
     $ git clone https://github.com/evemuproject/evemu_server.git evemu
     $ cd evemu
