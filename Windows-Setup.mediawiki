@@ -1,0 +1,24 @@
+==== Getting the Sourcecode ====
+'''GUI route''': Download [http://www.syntevo.com/smartgit/index.html Smartgit] and follow the on screen instructions to pull down the source from github.  This guide is not going to contain a primer on how to use SmartGit.  Most of our developers use the command line git, so most of this guide is going to be oriented more toward using git on the command line.
+'''Command Line route''':
+* Download and install [http://code.google.com/p/msysgit/ msysgit] command line environment for windows
+* Run the Git Bash tool to get the git command line
+* Using the 'cd' command, navigate to a directory location on your hard drive, such as '''C:\evemu\server''' and from that location in the command line for Git, type this:
+<pre>
+$ git clone https://github.com/evemuproject/evemu_server.git
+</pre>
+You'll end up with the source tree being copied to the location '''C:\evemu\server\evemu_server''' and you'll be ready for the next step.
+
+==== Dependencies ====
+'''NOTE:''' Dependencies are being automatically downloaded, installed, and linked to during the CMake process, so manually downloading, installing, extracting, and pointing CMake to dependencies is OPTIONAL.
+===== Tools and Dependencies =====
+'''RECOMMENDED: Visual Studio 2013 with Update 3 has been tested and approved for use on EVEmu.'''
+'''NOTE:  Visual Studio 2012 is EXPERIMENTAL and NOT officially supported by EVEmu yet.'''
+
+==== Building ====
+Create directory '''C:\evemu\server\evemu_server\build'''.
+Go to the directory where you have installed CMake, there should be subdirectory bin. Go in there and run cmake-gui.exe.
+In the edit box labeled '''Where is the source code:''', click Browse source and pick '''C:\evemu\server\evemu_server'''
+In the edit box labeled '''Where to build the binaries:''', click Browse build and pick '''C:\evemu\server\evemu_server\build'''
+Now, click Configure button in the lower-left part. Another dialog pops up, asking you to choose compilers and a generator. Choose Visual Studio 10 2010, then use default native compilers and press Finish.
+CMake starts configuring your build.
