@@ -1,4 +1,4 @@
-# Using NetBeans
+### Using NetBeans
 Select team->git->clone
 
 Enter the repository url.
